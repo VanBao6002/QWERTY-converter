@@ -1,4 +1,4 @@
-package com.qwertconverter;
+package com.qwertyconverter;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;

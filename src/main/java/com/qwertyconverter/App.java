@@ -1,4 +1,4 @@
-package com.qwertconverter;
+package com.qwertyconverter;
 
 /**
  * Hello world!
